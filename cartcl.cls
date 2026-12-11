@@ -1,6 +1,6 @@
 % Provide identification.
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesClass{cartcl}[2025-06-08 Custom article document class]
+\ProvidesClass{cartcl}[2026-12-11 Custom article document class]
 
 % Load base class and packages.
 \LoadClass{article}
@@ -12,12 +12,6 @@
     a4paper,
     margin=2cm
 ]{geometry}
-
-% Set parskip options.
-\RequirePackage[
-    skip=10pt plus1pt,
-    indent=0pt
-]{parskip}
 
 % Configure fancyhdr.
 \pagestyle{fancy}
